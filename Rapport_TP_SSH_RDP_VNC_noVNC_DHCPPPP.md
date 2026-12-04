@@ -8,7 +8,7 @@ Administration à distance : SSH, RDP, VNC et noVNC
 
 Serveur DHCP avec Kea et MariaDB
 
-**Réalisé par : Diewo Ndiaye**
+**Réalisé par : Diewo Ndiaye et Bineta Bassoum**
 
 **Enseignant : Dr Keba Gueye**
 
