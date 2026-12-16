@@ -27,7 +27,7 @@ Réseau commun : `192.168.56.0/24` (VirtualBox, hôte uniquement). **Kea écoute
 │   ├── db.glsi              zone directe
 │   ├── db.inv               zone inverse
 │   ├── smb.conf
-│   └── sshd_00-smarttech.conf
+│   
 ├── scripts/
 │   ├── appliquer-matrice.py  crée groupes, comptes, dossiers, partages (sur srv)
 
