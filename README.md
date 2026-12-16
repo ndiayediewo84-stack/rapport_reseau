@@ -30,10 +30,10 @@ Réseau commun : `192.168.56.0/24` (VirtualBox, hôte uniquement). **Kea écoute
 │   └── sshd_00-smarttech.conf
 ├── scripts/
 │   ├── appliquer-matrice.py  crée groupes, comptes, dossiers, partages (sur srv)
-│   ├── tests.py              tests automatiques (sur cli-linux)
-│   ├── configure-partage.ps1 partage Direction (sur PC-WIN)
-│   └── restaurer-pc.ps1      remise en état de PC-WIN
-└── captures/                 sorties texte des tests
+
+│   
+│   
+
 ```
 
 Les mots de passe, les clés privées et les fichiers `.pcap` ne sont jamais versionnés (voir `.gitignore`).
