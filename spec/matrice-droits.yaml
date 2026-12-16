@@ -1,0 +1,15 @@
+# Qui accede a quoi. rw = lecture + ecriture, r = lecture seule.
+groupes: [glsi, direction]
+
+utilisateurs:
+  bouki: [glsi]
+  toto:  [glsi]
+  dg:    [glsi, direction]
+partages:
+  projets:
+    chemin: /srv/samba/projets
+    acces: { glsi: rw }
+  direction:
+    chemin: /srv/samba/direction
+    chiffrement: true
+    acces: { direction: rw }

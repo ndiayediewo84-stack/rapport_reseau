@@ -1,0 +1,12 @@
+acl reseau_glsi {127.0.0.0/8; 192.168.56.0/24; };
+options {
+   directory "/var/cache/bind";
+   listen-on {127.0.0.1; 192.168.56.10; };
+   allow-query { reseau_glsi; };
+
+   recursion yes;
+   allow-recursion { reseau_glsi; };
+
+   forwarders {8.8.8.8; 1.1.1.1; };
+   dnssec-validation auto;
+};

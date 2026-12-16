@@ -1,0 +1,20 @@
+;
+; BIND data file for local loopback interface
+;
+$TTL	604800
+@	IN	SOA	srv.glsi.lan. diewo.glsi.lan. (
+			      2		; Serial
+			 604800		; Refresh
+			  86400		; Retry
+			2419200		; Expire
+			 604800 )	; Negative Cache TTL
+;
+@	     IN	     NS	     srv.glsi.lan.
+srv	     IN	     A	     192.168.56.10
+pc-win       IN      A       192.168.56.1
+cli-linux    IN      A       192.168.56.50
+
+
+fichiers     IN      CNAME   srv
+bureau       IN      CNAME   srv
+
