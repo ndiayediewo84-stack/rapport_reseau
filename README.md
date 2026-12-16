@@ -17,7 +17,7 @@ Réseau commun : `192.168.56.0/24` (VirtualBox, hôte uniquement). **Kea écoute
 ```text
 .
 ├── README.md
-├── rapport.docx             rapport illustré
+├── Rapport-TP-synthese.md            rapport illustré
 ├── spec/
 │   └── matrice-droits.yaml  qui accède à quoi
 ├── conf/                    configurations versionnées
